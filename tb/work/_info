@@ -1,0 +1,232 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/project/change_21_11_11/aes_128_prj/tb
+vaddroundkey
+Z1 !s110 1680227922
+!i10b 1
+!s100 ^9zGjDVYd11oLV2DB[;XV1
+IznL<I@^4:zJGC2H?zl=nJ1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1637558953
+8../time_aes_128/addroundkey.v
+F../time_aes_128/addroundkey.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1680227922.000000
+!s107 ../time_aes_128/addroundkey.v|
+!s90 -reportprogress|300|../time_aes_128/addroundkey.v|
+!i113 1
+Z5 tCvgOpt 0
+vaes_sbox
+Z6 !s110 1680227921
+!i10b 1
+!s100 T1Q@4Ca6eooEEkzm7i@EW3
+In::XCCc2M1JdR5PPNJG7n1
+R2
+R0
+Z7 w1637558870
+8../time_aes_128/aes_sbox.v
+F../time_aes_128/aes_sbox.v
+L0 1
+R3
+r1
+!s85 0
+31
+Z8 !s108 1680227921.000000
+!s107 ../time_aes_128/aes_sbox.v|
+!s90 -reportprogress|300|../time_aes_128/aes_sbox.v|
+!i113 1
+R5
+vaes_top
+R6
+!i10b 1
+!s100 ;[cIndKmhLB1_kf_Tm@3[0
+IimZO=Gohje7Ql=VgDzKNQ3
+R2
+R0
+w1680170227
+8../time_aes_128/aes_top.v
+F../time_aes_128/aes_top.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 ../time_aes_128/aes_top.v|
+!s90 -reportprogress|300|../time_aes_128/aes_top.v|
+!i113 1
+R5
+vaes_top_tb
+R6
+!i10b 1
+!s100 3<TaW9^zkdMbiz]A1Q>0:0
+I[V77HCQ_JHFJnbe_n;1[K2
+R2
+R0
+w1648691198
+8aes_top_tb.v
+Faes_top_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+R8
+!s107 aes_top_tb.v|
+!s90 -reportprogress|300|aes_top_tb.v|
+!i113 1
+R5
+vinvshiftrow
+R6
+!i10b 1
+!s100 b0?Pg5f^`Fk^[?F;aad0g0
+I48;ES^>6UWFi_E2^K]@Ki3
+R2
+R0
+R7
+8../time_aes_128/invshiftrow.v
+F../time_aes_128/invshiftrow.v
+L0 28
+R3
+r1
+!s85 0
+31
+R8
+!s107 ../time_aes_128/invshiftrow.v|
+!s90 -reportprogress|300|../time_aes_128/invshiftrow.v|
+!i113 1
+R5
+vkey_extend
+R1
+!i10b 1
+!s100 lEA9R8PzI`8]WIFEF:`633
+IU^zl;egld<]DQfVP7<N;k3
+R2
+R0
+w1637565744
+8../time_aes_128/key_extend.v
+F../time_aes_128/key_extend.v
+L0 22
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../time_aes_128/key_extend.v|
+!s90 -reportprogress|300|../time_aes_128/key_extend.v|
+!i113 1
+R5
+vkey_memory
+R1
+!i10b 1
+!s100 mk86c25KBG7<HdT`PTA>X0
+IcB8eTRBFJXgn^QdanFB>?0
+R2
+R0
+w1637561494
+8../time_aes_128/key_memory.v
+F../time_aes_128/key_memory.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../time_aes_128/key_memory.v|
+!s90 -reportprogress|300|../time_aes_128/key_memory.v|
+!i113 1
+R5
+vmemory_S
+R1
+!i10b 1
+!s100 4BmSRkz>lOR8UP2b_lXX?2
+IOJi4LdBb:J]mkzKeV]ehN3
+R2
+R0
+R7
+8../time_aes_128/memory_S.v
+F../time_aes_128/memory_S.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../time_aes_128/memory_S.v|
+!s90 -reportprogress|300|../time_aes_128/memory_S.v|
+!i113 1
+R5
+nmemory_@s
+vmemory_S_inv
+R1
+!i10b 1
+!s100 ]V475eOI@5Q=`W>ej5:DK3
+I4Rg4]m]CK<nAfAnRcmXcM2
+R2
+R0
+R7
+8../time_aes_128/memory_S_inv.v
+F../time_aes_128/memory_S_inv.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../time_aes_128/memory_S_inv.v|
+!s90 -reportprogress|300|../time_aes_128/memory_S_inv.v|
+!i113 1
+R5
+nmemory_@s_inv
+vmixcolum
+R1
+!i10b 1
+!s100 DFM^eh>_N5KK_T0:Y@k3?2
+ISWmf;3bSJgC8fHb[UjKE]1
+R2
+R0
+w1637564790
+8../time_aes_128/mixcolum.v
+F../time_aes_128/mixcolum.v
+L0 24
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../time_aes_128/mixcolum.v|
+!s90 -reportprogress|300|../time_aes_128/mixcolum.v|
+!i113 1
+R5
+vsbox_word
+R6
+!i10b 1
+!s100 YK83@0=aSn41_F2lHcb;A2
+IJDHFM]J`Lc1`;9CWf6`fZ1
+R2
+R0
+R7
+8../time_aes_128/sbox_word.v
+F../time_aes_128/sbox_word.v
+L0 3
+R3
+r1
+!s85 0
+31
+R8
+!s107 ../time_aes_128/sbox_word.v|
+!s90 -reportprogress|300|../time_aes_128/sbox_word.v|
+!i113 1
+R5

@@ -1,0 +1,654 @@
+<?xml version="1" encoding="UTF-8"?>
+<GAO_CONFIG>
+    <Version>3.0</Version>
+    <Mode>Standard</Mode>
+    <AoCore index="0" sample_clock="clk" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" trigger_pos="0" module_name="aes_128_top">
+        <SignalList>
+            <Bus name="dout0[63:0]">
+                <Signal>dout0[63]</Signal>
+                <Signal>dout0[62]</Signal>
+                <Signal>dout0[61]</Signal>
+                <Signal>dout0[60]</Signal>
+                <Signal>dout0[59]</Signal>
+                <Signal>dout0[58]</Signal>
+                <Signal>dout0[57]</Signal>
+                <Signal>dout0[56]</Signal>
+                <Signal>dout0[55]</Signal>
+                <Signal>dout0[54]</Signal>
+                <Signal>dout0[53]</Signal>
+                <Signal>dout0[52]</Signal>
+                <Signal>dout0[51]</Signal>
+                <Signal>dout0[50]</Signal>
+                <Signal>dout0[49]</Signal>
+                <Signal>dout0[48]</Signal>
+                <Signal>dout0[47]</Signal>
+                <Signal>dout0[46]</Signal>
+                <Signal>dout0[45]</Signal>
+                <Signal>dout0[44]</Signal>
+                <Signal>dout0[43]</Signal>
+                <Signal>dout0[42]</Signal>
+                <Signal>dout0[41]</Signal>
+                <Signal>dout0[40]</Signal>
+                <Signal>dout0[39]</Signal>
+                <Signal>dout0[38]</Signal>
+                <Signal>dout0[37]</Signal>
+                <Signal>dout0[36]</Signal>
+                <Signal>dout0[35]</Signal>
+                <Signal>dout0[34]</Signal>
+                <Signal>dout0[33]</Signal>
+                <Signal>dout0[32]</Signal>
+                <Signal>dout0[31]</Signal>
+                <Signal>dout0[30]</Signal>
+                <Signal>dout0[29]</Signal>
+                <Signal>dout0[28]</Signal>
+                <Signal>dout0[27]</Signal>
+                <Signal>dout0[26]</Signal>
+                <Signal>dout0[25]</Signal>
+                <Signal>dout0[24]</Signal>
+                <Signal>dout0[23]</Signal>
+                <Signal>dout0[22]</Signal>
+                <Signal>dout0[21]</Signal>
+                <Signal>dout0[20]</Signal>
+                <Signal>dout0[19]</Signal>
+                <Signal>dout0[18]</Signal>
+                <Signal>dout0[17]</Signal>
+                <Signal>dout0[16]</Signal>
+                <Signal>dout0[15]</Signal>
+                <Signal>dout0[14]</Signal>
+                <Signal>dout0[13]</Signal>
+                <Signal>dout0[12]</Signal>
+                <Signal>dout0[11]</Signal>
+                <Signal>dout0[10]</Signal>
+                <Signal>dout0[9]</Signal>
+                <Signal>dout0[8]</Signal>
+                <Signal>dout0[7]</Signal>
+                <Signal>dout0[6]</Signal>
+                <Signal>dout0[5]</Signal>
+                <Signal>dout0[4]</Signal>
+                <Signal>dout0[3]</Signal>
+                <Signal>dout0[2]</Signal>
+                <Signal>dout0[1]</Signal>
+                <Signal>dout0[0]</Signal>
+            </Bus>
+            <Bus name="dout1[63:0]">
+                <Signal>dout1[63]</Signal>
+                <Signal>dout1[62]</Signal>
+                <Signal>dout1[61]</Signal>
+                <Signal>dout1[60]</Signal>
+                <Signal>dout1[59]</Signal>
+                <Signal>dout1[58]</Signal>
+                <Signal>dout1[57]</Signal>
+                <Signal>dout1[56]</Signal>
+                <Signal>dout1[55]</Signal>
+                <Signal>dout1[54]</Signal>
+                <Signal>dout1[53]</Signal>
+                <Signal>dout1[52]</Signal>
+                <Signal>dout1[51]</Signal>
+                <Signal>dout1[50]</Signal>
+                <Signal>dout1[49]</Signal>
+                <Signal>dout1[48]</Signal>
+                <Signal>dout1[47]</Signal>
+                <Signal>dout1[46]</Signal>
+                <Signal>dout1[45]</Signal>
+                <Signal>dout1[44]</Signal>
+                <Signal>dout1[43]</Signal>
+                <Signal>dout1[42]</Signal>
+                <Signal>dout1[41]</Signal>
+                <Signal>dout1[40]</Signal>
+                <Signal>dout1[39]</Signal>
+                <Signal>dout1[38]</Signal>
+                <Signal>dout1[37]</Signal>
+                <Signal>dout1[36]</Signal>
+                <Signal>dout1[35]</Signal>
+                <Signal>dout1[34]</Signal>
+                <Signal>dout1[33]</Signal>
+                <Signal>dout1[32]</Signal>
+                <Signal>dout1[31]</Signal>
+                <Signal>dout1[30]</Signal>
+                <Signal>dout1[29]</Signal>
+                <Signal>dout1[28]</Signal>
+                <Signal>dout1[27]</Signal>
+                <Signal>dout1[26]</Signal>
+                <Signal>dout1[25]</Signal>
+                <Signal>dout1[24]</Signal>
+                <Signal>dout1[23]</Signal>
+                <Signal>dout1[22]</Signal>
+                <Signal>dout1[21]</Signal>
+                <Signal>dout1[20]</Signal>
+                <Signal>dout1[19]</Signal>
+                <Signal>dout1[18]</Signal>
+                <Signal>dout1[17]</Signal>
+                <Signal>dout1[16]</Signal>
+                <Signal>dout1[15]</Signal>
+                <Signal>dout1[14]</Signal>
+                <Signal>dout1[13]</Signal>
+                <Signal>dout1[12]</Signal>
+                <Signal>dout1[11]</Signal>
+                <Signal>dout1[10]</Signal>
+                <Signal>dout1[9]</Signal>
+                <Signal>dout1[8]</Signal>
+                <Signal>dout1[7]</Signal>
+                <Signal>dout1[6]</Signal>
+                <Signal>dout1[5]</Signal>
+                <Signal>dout1[4]</Signal>
+                <Signal>dout1[3]</Signal>
+                <Signal>dout1[2]</Signal>
+                <Signal>dout1[1]</Signal>
+                <Signal>dout1[0]</Signal>
+            </Bus>
+            <Signal>outputdata_vld</Signal>
+            <Signal>decrypt_i</Signal>
+            <Signal>start_i</Signal>
+        </SignalList>
+        <Triggers>
+            <Trigger index="0">
+                <SignalList>
+                    <Bus restorename="dout0[63:0]">
+                        <Signal>dout0[63]</Signal>
+                        <Signal>dout0[62]</Signal>
+                        <Signal>dout0[61]</Signal>
+                        <Signal>dout0[60]</Signal>
+                        <Signal>dout0[59]</Signal>
+                        <Signal>dout0[58]</Signal>
+                        <Signal>dout0[57]</Signal>
+                        <Signal>dout0[56]</Signal>
+                        <Signal>dout0[55]</Signal>
+                        <Signal>dout0[54]</Signal>
+                        <Signal>dout0[53]</Signal>
+                        <Signal>dout0[52]</Signal>
+                        <Signal>dout0[51]</Signal>
+                        <Signal>dout0[50]</Signal>
+                        <Signal>dout0[49]</Signal>
+                        <Signal>dout0[48]</Signal>
+                        <Signal>dout0[47]</Signal>
+                        <Signal>dout0[46]</Signal>
+                        <Signal>dout0[45]</Signal>
+                        <Signal>dout0[44]</Signal>
+                        <Signal>dout0[43]</Signal>
+                        <Signal>dout0[42]</Signal>
+                        <Signal>dout0[41]</Signal>
+                        <Signal>dout0[40]</Signal>
+                        <Signal>dout0[39]</Signal>
+                        <Signal>dout0[38]</Signal>
+                        <Signal>dout0[37]</Signal>
+                        <Signal>dout0[36]</Signal>
+                        <Signal>dout0[35]</Signal>
+                        <Signal>dout0[34]</Signal>
+                        <Signal>dout0[33]</Signal>
+                        <Signal>dout0[32]</Signal>
+                        <Signal>dout0[31]</Signal>
+                        <Signal>dout0[30]</Signal>
+                        <Signal>dout0[29]</Signal>
+                        <Signal>dout0[28]</Signal>
+                        <Signal>dout0[27]</Signal>
+                        <Signal>dout0[26]</Signal>
+                        <Signal>dout0[25]</Signal>
+                        <Signal>dout0[24]</Signal>
+                        <Signal>dout0[23]</Signal>
+                        <Signal>dout0[22]</Signal>
+                        <Signal>dout0[21]</Signal>
+                        <Signal>dout0[20]</Signal>
+                        <Signal>dout0[19]</Signal>
+                        <Signal>dout0[18]</Signal>
+                        <Signal>dout0[17]</Signal>
+                        <Signal>dout0[16]</Signal>
+                        <Signal>dout0[15]</Signal>
+                        <Signal>dout0[14]</Signal>
+                        <Signal>dout0[13]</Signal>
+                        <Signal>dout0[12]</Signal>
+                        <Signal>dout0[11]</Signal>
+                        <Signal>dout0[10]</Signal>
+                        <Signal>dout0[9]</Signal>
+                        <Signal>dout0[8]</Signal>
+                        <Signal>dout0[7]</Signal>
+                        <Signal>dout0[6]</Signal>
+                        <Signal>dout0[5]</Signal>
+                        <Signal>dout0[4]</Signal>
+                        <Signal>dout0[3]</Signal>
+                        <Signal>dout0[2]</Signal>
+                        <Signal>dout0[1]</Signal>
+                        <Signal>dout0[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1">
+                <SignalList>
+                    <Bus restorename="dout1[63:0]">
+                        <Signal>dout1[63]</Signal>
+                        <Signal>dout1[62]</Signal>
+                        <Signal>dout1[61]</Signal>
+                        <Signal>dout1[60]</Signal>
+                        <Signal>dout1[59]</Signal>
+                        <Signal>dout1[58]</Signal>
+                        <Signal>dout1[57]</Signal>
+                        <Signal>dout1[56]</Signal>
+                        <Signal>dout1[55]</Signal>
+                        <Signal>dout1[54]</Signal>
+                        <Signal>dout1[53]</Signal>
+                        <Signal>dout1[52]</Signal>
+                        <Signal>dout1[51]</Signal>
+                        <Signal>dout1[50]</Signal>
+                        <Signal>dout1[49]</Signal>
+                        <Signal>dout1[48]</Signal>
+                        <Signal>dout1[47]</Signal>
+                        <Signal>dout1[46]</Signal>
+                        <Signal>dout1[45]</Signal>
+                        <Signal>dout1[44]</Signal>
+                        <Signal>dout1[43]</Signal>
+                        <Signal>dout1[42]</Signal>
+                        <Signal>dout1[41]</Signal>
+                        <Signal>dout1[40]</Signal>
+                        <Signal>dout1[39]</Signal>
+                        <Signal>dout1[38]</Signal>
+                        <Signal>dout1[37]</Signal>
+                        <Signal>dout1[36]</Signal>
+                        <Signal>dout1[35]</Signal>
+                        <Signal>dout1[34]</Signal>
+                        <Signal>dout1[33]</Signal>
+                        <Signal>dout1[32]</Signal>
+                        <Signal>dout1[31]</Signal>
+                        <Signal>dout1[30]</Signal>
+                        <Signal>dout1[29]</Signal>
+                        <Signal>dout1[28]</Signal>
+                        <Signal>dout1[27]</Signal>
+                        <Signal>dout1[26]</Signal>
+                        <Signal>dout1[25]</Signal>
+                        <Signal>dout1[24]</Signal>
+                        <Signal>dout1[23]</Signal>
+                        <Signal>dout1[22]</Signal>
+                        <Signal>dout1[21]</Signal>
+                        <Signal>dout1[20]</Signal>
+                        <Signal>dout1[19]</Signal>
+                        <Signal>dout1[18]</Signal>
+                        <Signal>dout1[17]</Signal>
+                        <Signal>dout1[16]</Signal>
+                        <Signal>dout1[15]</Signal>
+                        <Signal>dout1[14]</Signal>
+                        <Signal>dout1[13]</Signal>
+                        <Signal>dout1[12]</Signal>
+                        <Signal>dout1[11]</Signal>
+                        <Signal>dout1[10]</Signal>
+                        <Signal>dout1[9]</Signal>
+                        <Signal>dout1[8]</Signal>
+                        <Signal>dout1[7]</Signal>
+                        <Signal>dout1[6]</Signal>
+                        <Signal>dout1[5]</Signal>
+                        <Signal>dout1[4]</Signal>
+                        <Signal>dout1[3]</Signal>
+                        <Signal>dout1[2]</Signal>
+                        <Signal>dout1[1]</Signal>
+                        <Signal>dout1[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="2">
+                <SignalList>
+                    <Signal>outputdata_vld</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="3">
+                <SignalList>
+                    <Signal>decrypt_i</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="4"/>
+            <Trigger index="5"/>
+            <Trigger index="6"/>
+            <Trigger index="7"/>
+            <Trigger index="8"/>
+            <Trigger index="9"/>
+            <Trigger index="10"/>
+            <Trigger index="11"/>
+            <Trigger index="12"/>
+            <Trigger index="13"/>
+            <Trigger index="14"/>
+            <Trigger index="15"/>
+        </Triggers>
+        <MatchUnits>
+            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="0" value1="0" trigger="3"/>
+            <MatchUnit index="1" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="1" value1="0" trigger="2"/>
+            <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="5" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="6" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="7" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="8" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="9" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="10" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="11" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="12" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="13" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="14" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="15" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+        </MatchUnits>
+        <Expressions type="Static">
+            <Expression>M0&amp;M1</Expression>
+        </Expressions>
+    </AoCore>
+    <AoCore index="1" sample_clock="clk" trig_type="0" storage_depth="1024" window_num="1" capture_amount="1024" trigger_pos="0" module_name="aes_128_top">
+        <SignalList>
+            <Bus name="dout0[63:0]">
+                <Signal>dout0[63]</Signal>
+                <Signal>dout0[62]</Signal>
+                <Signal>dout0[61]</Signal>
+                <Signal>dout0[60]</Signal>
+                <Signal>dout0[59]</Signal>
+                <Signal>dout0[58]</Signal>
+                <Signal>dout0[57]</Signal>
+                <Signal>dout0[56]</Signal>
+                <Signal>dout0[55]</Signal>
+                <Signal>dout0[54]</Signal>
+                <Signal>dout0[53]</Signal>
+                <Signal>dout0[52]</Signal>
+                <Signal>dout0[51]</Signal>
+                <Signal>dout0[50]</Signal>
+                <Signal>dout0[49]</Signal>
+                <Signal>dout0[48]</Signal>
+                <Signal>dout0[47]</Signal>
+                <Signal>dout0[46]</Signal>
+                <Signal>dout0[45]</Signal>
+                <Signal>dout0[44]</Signal>
+                <Signal>dout0[43]</Signal>
+                <Signal>dout0[42]</Signal>
+                <Signal>dout0[41]</Signal>
+                <Signal>dout0[40]</Signal>
+                <Signal>dout0[39]</Signal>
+                <Signal>dout0[38]</Signal>
+                <Signal>dout0[37]</Signal>
+                <Signal>dout0[36]</Signal>
+                <Signal>dout0[35]</Signal>
+                <Signal>dout0[34]</Signal>
+                <Signal>dout0[33]</Signal>
+                <Signal>dout0[32]</Signal>
+                <Signal>dout0[31]</Signal>
+                <Signal>dout0[30]</Signal>
+                <Signal>dout0[29]</Signal>
+                <Signal>dout0[28]</Signal>
+                <Signal>dout0[27]</Signal>
+                <Signal>dout0[26]</Signal>
+                <Signal>dout0[25]</Signal>
+                <Signal>dout0[24]</Signal>
+                <Signal>dout0[23]</Signal>
+                <Signal>dout0[22]</Signal>
+                <Signal>dout0[21]</Signal>
+                <Signal>dout0[20]</Signal>
+                <Signal>dout0[19]</Signal>
+                <Signal>dout0[18]</Signal>
+                <Signal>dout0[17]</Signal>
+                <Signal>dout0[16]</Signal>
+                <Signal>dout0[15]</Signal>
+                <Signal>dout0[14]</Signal>
+                <Signal>dout0[13]</Signal>
+                <Signal>dout0[12]</Signal>
+                <Signal>dout0[11]</Signal>
+                <Signal>dout0[10]</Signal>
+                <Signal>dout0[9]</Signal>
+                <Signal>dout0[8]</Signal>
+                <Signal>dout0[7]</Signal>
+                <Signal>dout0[6]</Signal>
+                <Signal>dout0[5]</Signal>
+                <Signal>dout0[4]</Signal>
+                <Signal>dout0[3]</Signal>
+                <Signal>dout0[2]</Signal>
+                <Signal>dout0[1]</Signal>
+                <Signal>dout0[0]</Signal>
+            </Bus>
+            <Bus name="dout1[63:0]">
+                <Signal>dout1[63]</Signal>
+                <Signal>dout1[62]</Signal>
+                <Signal>dout1[61]</Signal>
+                <Signal>dout1[60]</Signal>
+                <Signal>dout1[59]</Signal>
+                <Signal>dout1[58]</Signal>
+                <Signal>dout1[57]</Signal>
+                <Signal>dout1[56]</Signal>
+                <Signal>dout1[55]</Signal>
+                <Signal>dout1[54]</Signal>
+                <Signal>dout1[53]</Signal>
+                <Signal>dout1[52]</Signal>
+                <Signal>dout1[51]</Signal>
+                <Signal>dout1[50]</Signal>
+                <Signal>dout1[49]</Signal>
+                <Signal>dout1[48]</Signal>
+                <Signal>dout1[47]</Signal>
+                <Signal>dout1[46]</Signal>
+                <Signal>dout1[45]</Signal>
+                <Signal>dout1[44]</Signal>
+                <Signal>dout1[43]</Signal>
+                <Signal>dout1[42]</Signal>
+                <Signal>dout1[41]</Signal>
+                <Signal>dout1[40]</Signal>
+                <Signal>dout1[39]</Signal>
+                <Signal>dout1[38]</Signal>
+                <Signal>dout1[37]</Signal>
+                <Signal>dout1[36]</Signal>
+                <Signal>dout1[35]</Signal>
+                <Signal>dout1[34]</Signal>
+                <Signal>dout1[33]</Signal>
+                <Signal>dout1[32]</Signal>
+                <Signal>dout1[31]</Signal>
+                <Signal>dout1[30]</Signal>
+                <Signal>dout1[29]</Signal>
+                <Signal>dout1[28]</Signal>
+                <Signal>dout1[27]</Signal>
+                <Signal>dout1[26]</Signal>
+                <Signal>dout1[25]</Signal>
+                <Signal>dout1[24]</Signal>
+                <Signal>dout1[23]</Signal>
+                <Signal>dout1[22]</Signal>
+                <Signal>dout1[21]</Signal>
+                <Signal>dout1[20]</Signal>
+                <Signal>dout1[19]</Signal>
+                <Signal>dout1[18]</Signal>
+                <Signal>dout1[17]</Signal>
+                <Signal>dout1[16]</Signal>
+                <Signal>dout1[15]</Signal>
+                <Signal>dout1[14]</Signal>
+                <Signal>dout1[13]</Signal>
+                <Signal>dout1[12]</Signal>
+                <Signal>dout1[11]</Signal>
+                <Signal>dout1[10]</Signal>
+                <Signal>dout1[9]</Signal>
+                <Signal>dout1[8]</Signal>
+                <Signal>dout1[7]</Signal>
+                <Signal>dout1[6]</Signal>
+                <Signal>dout1[5]</Signal>
+                <Signal>dout1[4]</Signal>
+                <Signal>dout1[3]</Signal>
+                <Signal>dout1[2]</Signal>
+                <Signal>dout1[1]</Signal>
+                <Signal>dout1[0]</Signal>
+            </Bus>
+            <Signal>outputdata_vld</Signal>
+            <Signal>decrypt_i</Signal>
+            <Signal>start_i</Signal>
+        </SignalList>
+        <Triggers>
+            <Trigger index="0">
+                <SignalList>
+                    <Bus restorename="dout0[63:0]">
+                        <Signal>dout0[63]</Signal>
+                        <Signal>dout0[62]</Signal>
+                        <Signal>dout0[61]</Signal>
+                        <Signal>dout0[60]</Signal>
+                        <Signal>dout0[59]</Signal>
+                        <Signal>dout0[58]</Signal>
+                        <Signal>dout0[57]</Signal>
+                        <Signal>dout0[56]</Signal>
+                        <Signal>dout0[55]</Signal>
+                        <Signal>dout0[54]</Signal>
+                        <Signal>dout0[53]</Signal>
+                        <Signal>dout0[52]</Signal>
+                        <Signal>dout0[51]</Signal>
+                        <Signal>dout0[50]</Signal>
+                        <Signal>dout0[49]</Signal>
+                        <Signal>dout0[48]</Signal>
+                        <Signal>dout0[47]</Signal>
+                        <Signal>dout0[46]</Signal>
+                        <Signal>dout0[45]</Signal>
+                        <Signal>dout0[44]</Signal>
+                        <Signal>dout0[43]</Signal>
+                        <Signal>dout0[42]</Signal>
+                        <Signal>dout0[41]</Signal>
+                        <Signal>dout0[40]</Signal>
+                        <Signal>dout0[39]</Signal>
+                        <Signal>dout0[38]</Signal>
+                        <Signal>dout0[37]</Signal>
+                        <Signal>dout0[36]</Signal>
+                        <Signal>dout0[35]</Signal>
+                        <Signal>dout0[34]</Signal>
+                        <Signal>dout0[33]</Signal>
+                        <Signal>dout0[32]</Signal>
+                        <Signal>dout0[31]</Signal>
+                        <Signal>dout0[30]</Signal>
+                        <Signal>dout0[29]</Signal>
+                        <Signal>dout0[28]</Signal>
+                        <Signal>dout0[27]</Signal>
+                        <Signal>dout0[26]</Signal>
+                        <Signal>dout0[25]</Signal>
+                        <Signal>dout0[24]</Signal>
+                        <Signal>dout0[23]</Signal>
+                        <Signal>dout0[22]</Signal>
+                        <Signal>dout0[21]</Signal>
+                        <Signal>dout0[20]</Signal>
+                        <Signal>dout0[19]</Signal>
+                        <Signal>dout0[18]</Signal>
+                        <Signal>dout0[17]</Signal>
+                        <Signal>dout0[16]</Signal>
+                        <Signal>dout0[15]</Signal>
+                        <Signal>dout0[14]</Signal>
+                        <Signal>dout0[13]</Signal>
+                        <Signal>dout0[12]</Signal>
+                        <Signal>dout0[11]</Signal>
+                        <Signal>dout0[10]</Signal>
+                        <Signal>dout0[9]</Signal>
+                        <Signal>dout0[8]</Signal>
+                        <Signal>dout0[7]</Signal>
+                        <Signal>dout0[6]</Signal>
+                        <Signal>dout0[5]</Signal>
+                        <Signal>dout0[4]</Signal>
+                        <Signal>dout0[3]</Signal>
+                        <Signal>dout0[2]</Signal>
+                        <Signal>dout0[1]</Signal>
+                        <Signal>dout0[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="1">
+                <SignalList>
+                    <Bus restorename="dout1[63:0]">
+                        <Signal>dout1[63]</Signal>
+                        <Signal>dout1[62]</Signal>
+                        <Signal>dout1[61]</Signal>
+                        <Signal>dout1[60]</Signal>
+                        <Signal>dout1[59]</Signal>
+                        <Signal>dout1[58]</Signal>
+                        <Signal>dout1[57]</Signal>
+                        <Signal>dout1[56]</Signal>
+                        <Signal>dout1[55]</Signal>
+                        <Signal>dout1[54]</Signal>
+                        <Signal>dout1[53]</Signal>
+                        <Signal>dout1[52]</Signal>
+                        <Signal>dout1[51]</Signal>
+                        <Signal>dout1[50]</Signal>
+                        <Signal>dout1[49]</Signal>
+                        <Signal>dout1[48]</Signal>
+                        <Signal>dout1[47]</Signal>
+                        <Signal>dout1[46]</Signal>
+                        <Signal>dout1[45]</Signal>
+                        <Signal>dout1[44]</Signal>
+                        <Signal>dout1[43]</Signal>
+                        <Signal>dout1[42]</Signal>
+                        <Signal>dout1[41]</Signal>
+                        <Signal>dout1[40]</Signal>
+                        <Signal>dout1[39]</Signal>
+                        <Signal>dout1[38]</Signal>
+                        <Signal>dout1[37]</Signal>
+                        <Signal>dout1[36]</Signal>
+                        <Signal>dout1[35]</Signal>
+                        <Signal>dout1[34]</Signal>
+                        <Signal>dout1[33]</Signal>
+                        <Signal>dout1[32]</Signal>
+                        <Signal>dout1[31]</Signal>
+                        <Signal>dout1[30]</Signal>
+                        <Signal>dout1[29]</Signal>
+                        <Signal>dout1[28]</Signal>
+                        <Signal>dout1[27]</Signal>
+                        <Signal>dout1[26]</Signal>
+                        <Signal>dout1[25]</Signal>
+                        <Signal>dout1[24]</Signal>
+                        <Signal>dout1[23]</Signal>
+                        <Signal>dout1[22]</Signal>
+                        <Signal>dout1[21]</Signal>
+                        <Signal>dout1[20]</Signal>
+                        <Signal>dout1[19]</Signal>
+                        <Signal>dout1[18]</Signal>
+                        <Signal>dout1[17]</Signal>
+                        <Signal>dout1[16]</Signal>
+                        <Signal>dout1[15]</Signal>
+                        <Signal>dout1[14]</Signal>
+                        <Signal>dout1[13]</Signal>
+                        <Signal>dout1[12]</Signal>
+                        <Signal>dout1[11]</Signal>
+                        <Signal>dout1[10]</Signal>
+                        <Signal>dout1[9]</Signal>
+                        <Signal>dout1[8]</Signal>
+                        <Signal>dout1[7]</Signal>
+                        <Signal>dout1[6]</Signal>
+                        <Signal>dout1[5]</Signal>
+                        <Signal>dout1[4]</Signal>
+                        <Signal>dout1[3]</Signal>
+                        <Signal>dout1[2]</Signal>
+                        <Signal>dout1[1]</Signal>
+                        <Signal>dout1[0]</Signal>
+                    </Bus>
+                </SignalList>
+            </Trigger>
+            <Trigger index="2">
+                <SignalList>
+                    <Signal>outputdata_vld</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="3">
+                <SignalList>
+                    <Signal>decrypt_i</Signal>
+                </SignalList>
+            </Trigger>
+            <Trigger index="4"/>
+            <Trigger index="5"/>
+            <Trigger index="6"/>
+            <Trigger index="7"/>
+            <Trigger index="8"/>
+            <Trigger index="9"/>
+            <Trigger index="10"/>
+            <Trigger index="11"/>
+            <Trigger index="12"/>
+            <Trigger index="13"/>
+            <Trigger index="14"/>
+            <Trigger index="15"/>
+        </Triggers>
+        <MatchUnits>
+            <MatchUnit index="0" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="1" value1="0" trigger="2"/>
+            <MatchUnit index="1" enabled="1" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="1" value1="0" trigger="3"/>
+            <MatchUnit index="2" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="3" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="4" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="5" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="6" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="7" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="8" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="9" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="10" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="11" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="12" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="13" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="14" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+            <MatchUnit index="15" enabled="0" match_type="0" counter_enable="0" counter_width="2" counter="2" countinuous="0" func="0" value0="" value1=""/>
+        </MatchUnits>
+        <Expressions type="Static">
+            <Expression>M0&amp;M1</Expression>
+        </Expressions>
+    </AoCore>
+    <GAO_ID>1000001101000111</GAO_ID>
+</GAO_CONFIG>
